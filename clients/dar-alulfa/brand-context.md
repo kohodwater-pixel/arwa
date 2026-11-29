@@ -58,10 +58,10 @@
 
 | Date | Decision | Approved by |
 |---|---|---|
-| | | |
+| 2026-11-29 | Retouch scope: remove the logo and the three price numbers only; «خصم 50%» is not a price and stays. Rays around the disc are ambiguous, so two variants are delivered (rays kept / rays removed). Classical (non-AI) fill and 2× Lanczos upscale | Client (scope) / Creative Director (variants) |
 
 ## 7. Deliveries
 
 | Date | What was delivered | Where |
 |---|---|---|
-| | | |
+| 2026-11-29 | Offers story retouch v01, two variants at 1798×3198 (PNG + JPG) and 1× PNGs. Creative Director's own pixel diff against the original: changes only inside the logo and three digit areas | `05-designs/offers-story-retouch/` |

@@ -1,0 +1,33 @@
+== rays-kept: size (899, 1599); changed px 17225; mask px 17574
+   max difference outside the masks: 0 | changed px outside masks: 0
+   changed region: x 374-497, y 142-265  (12242 px, max diff 197)
+   changed region: x 401-443, y 504-541  (1259 px, max diff 158)
+   changed region: x 392-448, y 895-928  (1557 px, max diff 103)
+   changed region: x 401-462, y 1188-1231  (2167 px, max diff 199)
+   line 80 riyal symbol box x 376-399 y 500-544: max diff 0
+   line 80 word box x 444-504 y 500-547: max diff 0
+   line 130 riyal symbol box x 360-390 y 885-931: max diff 0
+   line 130 word box x 449-511 y 885-933: max diff 0
+   line 200 riyal symbol box x 368-399 y 1188-1235: max diff 0
+   line 200 word box x 463-527 y 1188-1237: max diff 0
+   bicubic: max over source max 0, min under source min 2
+   lanczos: max over source max 0, min under source min -1
+   lanczos+usm: max over source max 0, min under source min -1
+== rays-removed: size (899, 1599); changed px 24283; mask px 24748
+   max difference outside the masks: 0 | changed px outside masks: 0
+   changed region: x 245-556, y 86-265  (19300 px, max diff 197)
+   changed region: x 401-443, y 504-541  (1259 px, max diff 158)
+   changed region: x 392-448, y 895-928  (1557 px, max diff 103)
+   changed region: x 401-462, y 1188-1231  (2167 px, max diff 199)
+   line 80 riyal symbol box x 376-399 y 500-544: max diff 0
+   line 80 word box x 444-504 y 500-547: max diff 0
+   line 130 riyal symbol box x 360-390 y 885-931: max diff 0
+   line 130 word box x 449-511 y 885-933: max diff 0
+   line 200 riyal symbol box x 368-399 y 1188-1235: max diff 0
+   line 200 word box x 463-527 y 1188-1237: max diff 0
+dar-alulfa_offers-story_no-logo-no-prices-rays-kept-1x_ar_v01.png (899, 1599) RGB 1349205 bytes 
+dar-alulfa_offers-story_no-logo-no-prices-rays-kept_ar_v01.jpg (1798, 3198) RGB 1110272 bytes [(1, 1, 1, 0), (2, 1, 1, 1), (3, 1, 1, 1)]
+dar-alulfa_offers-story_no-logo-no-prices-rays-kept_ar_v01.png (1798, 3198) RGB 4047417 bytes 
+dar-alulfa_offers-story_no-logo-no-prices-rays-removed-1x_ar_v01.png (899, 1599) RGB 1341172 bytes 
+dar-alulfa_offers-story_no-logo-no-prices-rays-removed_ar_v01.jpg (1798, 3198) RGB 1099468 bytes [(1, 1, 1, 0), (2, 1, 1, 1), (3, 1, 1, 1)]
+dar-alulfa_offers-story_no-logo-no-prices-rays-removed_ar_v01.png (1798, 3198) RGB 4014255 bytes 

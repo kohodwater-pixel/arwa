@@ -1,0 +1,16 @@
+digit mask 80: bbox x 401-443  y 503-541  px 1386  ground [213. 191. 167.]
+digit mask 130: bbox x 392-448  y 891-928  px 1728  ground [178. 143. 113.]
+digit mask 200: bbox x 401-462  y 1188-1231  px 2204  ground [108.  58.  31.]
+arch circle: centre (448.50,397.77) r 277.60  fit rms 0.45 on 211 pts
+  ray at (434,125) len 47 px, faint tip +8 px, axis miss 4.0
+  ray at (401,137) len 40 px, faint tip +12 px, axis miss 5.2
+  ray at (472,137) len 41 px, faint tip +19 px, axis miss 15.3
+  ray at (376,151) len 50 px, faint tip +8 px, axis miss 19.2
+  ray at (502,153) len 56 px, faint tip +2 px, axis miss 25.0
+  ray at (341,182) len 85 px, faint tip +7 px, axis miss 20.4
+  ray at (511,186) len 57 px, faint tip +1 px, axis miss 40.4
+  ray at (520,218) len 58 px, faint tip +2 px, axis miss 26.8
+  ray at (351,218) len 61 px, faint tip +72 px, axis miss 24.5
+rays found: 9
+panel fine-grain std (high-pass sigma 2) per channel: [0.9  0.99 1.45]
+written with logo fill mode: smooth
