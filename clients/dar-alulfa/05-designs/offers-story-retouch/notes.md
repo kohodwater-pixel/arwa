@@ -1,9 +1,29 @@
 # Offers story retouch — notes
 
-**Client:** dar-alulfa. **Date:** 2026-11-29. **Version:** v01 (not yet reviewed or approved).
+**Client:** dar-alulfa. **Date:** 2026-11-29. **Version:** v02 of variant B (rays removed) after review r1; variant A v02 is still to be built. v01 files are in `_archive/`. Not yet approved.
 **Source:** `_originals/dar-alulfa_offers-story_original_ar.jpg` (899 × 1599 JPEG, 4:2:0). The original was read only; it is unchanged.
 
-## What was made
+## v02 — changes after review r1 (2026-11-29)
+
+**Done: variant B (rays removed).** Files: `dar-alulfa_offers-story_no-logo-no-prices-rays-removed_ar_v02.png` / `.jpg` (1798 × 3198) and `...rays-removed-1x_ar_v02.png` (899 × 1599). **Not done yet: variant A v02** (`_work/retouch_v02.py A` is prepared but has not been run or checked).
+
+Why v01 failed: its smooth fill behind the logo was 10–13 levels lighter than the leaf shadow just outside the lower arc, so the shadow was cut on a clearly visible circular curve above the name. The v01 note that called this "very faint" understated it. In B the top-ray repair over the foliage was also a soft grey-blue smear.
+
+What changed (same masks, same digit fills, still no AI tool):
+- **Panel behind the logo:** rebuilt by classical exemplar cloning (Criminisi-style): 9 × 9 px patches of real panel pixels from this same image, picked by masked sum of squared differences and copied in from the edge inwards, then blended into the surroundings with a Poisson solve. The leaf-shadow tone and its edges now run through the area.
+- **Top ray over the foliage (and the other ray tips above the arch):** rebuilt the same way from neighbouring foliage (7 × 7 px patches, orange/brown source pixels excluded). The arch edge is still continued by arc interpolation and stays crisp.
+- Script: `python3 _work/retouch_v02.py B`, then `python3 _work/check_v02.py rays-removed` (log: `_work/verify_v02_rays-removed.log`).
+
+Verification of B v02: changed pixels outside the masks 0, maximum difference outside 0; changed areas unchanged from v01 (logo x 245–556, y 86–265; prices as listed above); riyal symbols and «عرض» pixel-identical. Viewed: `_work/v02_ba300_rays-removed_logo.png` (300 %), `_work/v02_x10contrast_rays-removed_logo.png` (10× contrast: no circular edge), `_work/v02_topray800_rays-removed.png`, `_work/v02_2x_logo-area_rays-removed.png`.
+
+Limits of B v02:
+- The leaf shadows inside the old logo area are cloned from the neighbouring panel: plausible, not the real ones.
+- At 10× contrast, a few thin faint lines (a few levels) can still be made out along where some rays lay; they are not visible at 300 % normal contrast.
+- The foliage repair above the arch is made of copied 7 px patches; at 800 % it looks slightly blocky, with no smear.
+
+The sections below describe v01 and remain valid for the prices, the masks and the upscale; the logo-area method and the "Variant A / Variant B" limits there are superseded by this section.
+
+## What was made (v01, now in `_archive/`)
 
 | File | Size (px) | What |
 |---|---|---|
