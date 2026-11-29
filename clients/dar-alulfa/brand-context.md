@@ -66,3 +66,4 @@
 |---|---|---|
 | 2026-11-29 | Offers story retouch v01, two variants at 1798×3198 (PNG + JPG) and 1× PNGs. Creative Director's own pixel diff against the original: changes only inside the logo and three digit areas | `05-designs/offers-story-retouch/` |
 | 2026-11-29 | Retouch v02, "rays removed" variant only (1798×3198 PNG + JPG, 1× PNG), after review r1: logo-area fill rebuilt, top-ray repair redone. Pixel diff: 0 changes outside the four edit areas. v01 archived. "Rays kept" variant not rebuilt (not recommended). Review r2 running | `05-designs/offers-story-retouch/` |
+| 2026-11-29 | Quality review r2 of retouch v02 (rays removed): PASS WITH NOTES — both r1 issues fixed; 2× is exact Lanczos of 1×; two minor notes (small pale notch at arch apex 1× x≈419–440, y≈111–121; slightly patchy cloned shadows at 300 %), no fix required. Awaiting client confirmation of this variant | `05-designs/offers-story-retouch/` |
