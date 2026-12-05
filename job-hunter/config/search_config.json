@@ -1,0 +1,165 @@
+{
+  "country": "Saudi Arabia",
+  "country_ar": "المملكة العربية السعودية",
+  "scope": "all regions",
+  "home_city": "Madinah",
+  "salary_target_sar_monthly": {
+    "min": 8000,
+    "max": 12000
+  },
+  "salary_exclude_if_stated_max_below": 7000,
+  "sectors": [
+    "travel",
+    "tourism",
+    "aviation and airport services",
+    "hospitality",
+    "operations management",
+    "project management"
+  ],
+  "languages": [
+    "ar",
+    "en"
+  ],
+  "max_posting_age_days": 30,
+  "daily_run_time": "08:00 Asia/Riyadh",
+  "report_top_n": 10,
+  "target_titles": [
+    "Project Manager",
+    "Project Coordinator",
+    "Projects Administration Manager",
+    "Operations Manager",
+    "Operations Supervisor",
+    "Travel Operations Manager",
+    "Tourism Operations Manager",
+    "Travel Consultant",
+    "Travel Coordinator",
+    "Business Development Manager",
+    "Airport Operations Supervisor",
+    "Customer Experience Manager"
+  ],
+  "similar_titles": [
+    "Operations Coordinator",
+    "Project Administrator",
+    "PMO Coordinator",
+    "Program Coordinator",
+    "Airport Services Supervisor",
+    "Passenger Services Supervisor",
+    "Lounge Supervisor",
+    "Lounge Manager",
+    "Guest Relations Supervisor",
+    "Guest Experience Supervisor",
+    "Customer Service Supervisor",
+    "Customer Service Manager",
+    "Front Office Supervisor",
+    "Duty Manager",
+    "Hajj and Umrah Operations",
+    "Facilities Supervisor",
+    "Security and Safety Supervisor",
+    "Administration Manager",
+    "Office Manager"
+  ],
+  "titles_ar": [
+    "مدير مشاريع",
+    "منسق مشاريع",
+    "مدير إدارة المشاريع",
+    "مدير عمليات",
+    "مشرف عمليات",
+    "منسق عمليات",
+    "مدير عمليات السفر",
+    "مستشار سفر",
+    "منسق سفر",
+    "مدير تطوير أعمال",
+    "مشرف عمليات مطار",
+    "مشرف خدمات المسافرين",
+    "مدير تجربة العملاء",
+    "مشرف خدمة عملاء",
+    "مشرف صالة",
+    "مشرف أمن وسلامة",
+    "مدير إداري"
+  ],
+  "sabbar_role_slugs": [
+    "project-manager",
+    "project-coordinator",
+    "operations-manager",
+    "operations-supervisor",
+    "operations-coordinator",
+    "travel-consultant",
+    "travel-coordinator",
+    "business-development-manager",
+    "airport-operations-supervisor",
+    "customer-experience-manager",
+    "customer-service-supervisor",
+    "customer-service-manager",
+    "guest-relations-supervisor",
+    "administration-manager",
+    "security-supervisor",
+    "duty-manager",
+    "tourism-operations-manager",
+    "travel-operations-manager",
+    "front-office-supervisor",
+    "office-manager"
+  ],
+  "sabbar_extra_paths": [
+    "c-medina",
+    "r-travel-agent",
+    "r-reservation-agent"
+  ],
+  "title_include_regex": "(project|projects|pmo|program(me)?)\\s*(manager|coordinator|administrator|admin|officer|lead|supervisor)|operations?\\s*(manager|supervisor|coordinator|officer|lead)|travel|reservation|ticketing|حجوزات|تذاكر|tourism|touris|airport|airline|passenger|lounge|guest (relations|experience|service)|customer (experience|service|care|success)\\s*(manager|supervisor|lead|team leader)|business development|duty (manager|supervisor)|front office (manager|supervisor)|(security|safety).*(supervisor|manager)|admin(istration|istrative)?\\s*(manager|supervisor)|office manager|hajj|umrah|مشاريع|عمليات|سفر|سياح|مطار|تجربة العملاء|خدمة العملاء|تطوير أعمال|أمن وسلامة|مدير إداري|حج|عمرة",
+  "title_exclude_regex": "engineer|nurse|doctor|physician|accountant|chef|cook|driver|technician|developer|software|architect|pharmac|teacher|lawyer|mechanic|electric|civil|hvac|barista|waiter|cashier|restaurant|warehouse|logistics|supply chain|construction|site manager|medical|dental|clinic|laborator|intern\\b|director|senior manager|head of|vice president|\\bvp\\b|chief|مهندس|ممرض|طبيب|محاسب|طباخ|سائق|فني|مطعم|مستودع|باريستا|صيدل",
+  "sources": {
+    "sabbar": {
+      "mode": "direct_fetch",
+      "base": "https://sabbar.com",
+      "note": "robots.txt allows all; JobPosting structured data with datePosted and salary"
+    },
+    "workable": {
+      "mode": "direct_fetch",
+      "base": "https://apply.workable.com",
+      "note": "company career pages hosted on Workable, e.g. Tibah Airports"
+    },
+    "linkedin": {
+      "mode": "web_search_only",
+      "note": "Terms forbid automated access; use search engine results, user opens the link"
+    },
+    "indeed_sa": {
+      "mode": "web_search_only",
+      "note": "Terms forbid automated access; Cloudflare protected"
+    },
+    "bayt": {
+      "mode": "web_search_only",
+      "note": "Cloudflare challenge on direct requests; not bypassed"
+    },
+    "gulftalent": {
+      "mode": "web_search_only",
+      "note": "robots.txt disallows AI agents; 403 on direct requests"
+    },
+    "naukrigulf": {
+      "mode": "web_search_only",
+      "note": "not reachable from the cloud environment"
+    },
+    "jadarat": {
+      "mode": "manual",
+      "note": "Cloudflare block plus Nafath login; candidate searches and applies personally"
+    },
+    "company_career_sites": {
+      "mode": "web_search_then_fetch_if_allowed",
+      "note": "add the host to the environment allowlist when a specific employer site is needed"
+    }
+  },
+  "workable_companies": [
+    "tibah",
+    "eramtalent-1",
+    "qiddiya-investment-company-1",
+    "seven-7"
+  ],
+  "workable_queries": [
+    "coordinator",
+    "operations",
+    "administrator",
+    "guest",
+    "customer",
+    "travel",
+    "project",
+    "supervisor"
+  ]
+}

@@ -92,3 +92,7 @@ brief ──► research ──► strategy ──► [naming] ──► creativ
 - `scripts/collect_html.py` — copies an HTML source with everything it links to into one self-contained folder, for delivery
 - `scripts/build_agents.py` — regenerates the ten agent files from one source
 - `templates/` and `quality-control/` — starting structures and review checklists
+
+## Sultan AI Job Hunter (separate system)
+
+`job-hunter/` and the skills `job-hunter`, `job-match-ats`, `cv-tailor`, `cover-letter`, `recruiter-outreach`, `application-tracker` and `daily-job-report` are a personal job-search system, not agency client work. The Creative Director role, client folders and agency agents above do not apply to it. Start from `job-hunter/README_AR.md` and `job-hunter/CANDIDATE_PROFILE.md`. Two rules: nothing is added to a CV or letter that is not in the candidate profile, and no job application or message is ever sent without the user's explicit approval. `job-hunter/private/` holds contact details and is never committed.
