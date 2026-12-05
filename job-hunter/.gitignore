@@ -1,3 +1,4 @@
 # personal data: this repository is public
 private/
 applications/
+__pycache__/

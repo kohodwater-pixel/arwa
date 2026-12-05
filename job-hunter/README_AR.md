@@ -77,4 +77,4 @@ python3 job-hunter/scripts/jh.py export                     # CSV ولوحة ا�
 
 ## الخصوصية
 
-المستودع عام (public). رقم الجوال والبريد والسيرة الأصلية في `job-hunter/private/` وهو مستبعد من git. راجع `.gitignore` قبل تغيير ذلك.
+المستودع عام (public). رقم الجوال والبريد والسيرة الأصلية في `job-hunter/private/`، والسير المخصصة والخطابات في `job-hunter/applications/`، وكلاهما مستبعد من git ولا يُرفع. راجع `.gitignore` قبل تغيير ذلك.
