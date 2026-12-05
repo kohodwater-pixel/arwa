@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Sultan AI Job Hunter - tracker database, Sabbar fetcher, daily report.
+"""Sultan AI Job Hunter - tracker database, Workable career-page fetcher, daily report.
 
 Usage (run from the repository root):
   python3 job-hunter/scripts/jh.py init
-  python3 job-hunter/scripts/jh.py fetch-sabbar [--pages 2]
   python3 job-hunter/scripts/jh.py fetch-workable            # employer career pages on Workable
+  python3 job-hunter/scripts/jh.py fetch-board               # Workable public job board, all employers
   python3 job-hunter/scripts/jh.py add jobs.json            # jobs found by web search
   python3 job-hunter/scripts/jh.py pending                  # jobs waiting for a match score
   python3 job-hunter/scripts/jh.py show ID
@@ -214,6 +214,8 @@ def sabbar_detail(base, path):
 
 def cmd_fetch_sabbar(a):
     c = cfg()
+    if c["sources"].get("sabbar", {}).get("mode") == "disabled":
+        sys.exit("Sabbar is disabled in search_config.json (removed at the user's request).")
     base = c["sources"]["sabbar"]["base"]
     inc = re.compile(c["title_include_regex"], re.I)
     exc = re.compile(c["title_exclude_regex"], re.I)
@@ -359,6 +361,59 @@ def cmd_fetch_workable(a):
         print(f"  {comp}: relevant titles {found}, added {added}", flush=True)
 
 
+def cmd_fetch_board(a):
+    """Workable public job board (jobs.workable.com): keyword search across all employers."""
+    c = cfg()
+    base = c["sources"]["workable_board"]["base"]
+    inc = re.compile(c["title_include_regex"], re.I)
+    exc = re.compile(c["title_exclude_regex"], re.I)
+    con = db()
+    seen, tot_found, tot_added = set(), 0, 0
+    for days in (7, c["max_posting_age_days"]):
+        for q in c["target_titles"] + c["similar_titles"] + c.get("board_extra_queries", []):
+            url = f"{base}/jobs.md?query={urllib.parse.quote_plus(q)}&location=Saudi+Arabia&day_range={days}"
+            code, body = http_get(url)
+            time.sleep(1)
+            if code != 200:
+                continue
+            found = added = 0
+            for line in body.split("\n---")[0].splitlines():
+                cells = [x.strip() for x in line.strip().strip("|").split("|")]
+                if len(cells) != 6 or not cells[5].startswith("[View]("):
+                    continue
+                title, company, loc, _wp, typ, link = cells
+                link = link[7:-1]
+                if link in seen or "Saudi Arabia" not in loc:
+                    continue
+                seen.add(link)
+                if not inc.search(title) or exc.search(title):
+                    continue
+                found += 1
+                page = link[:-3]
+                job = {"source": "workable_board", "source_job_id": page.rsplit("/", 1)[-1], "title": title,
+                       "company": company, "city": loc.replace(", Saudi Arabia", ""), "url": page}
+                if con.execute("SELECT 1 FROM jobs WHERE url=? OR dedupe_key=?", (page, dedupe_key(job))).fetchone():
+                    con.execute("UPDATE jobs SET last_seen_at=? WHERE url=? OR dedupe_key=?", (now(), page, dedupe_key(job)))
+                    continue
+                code, md = http_get(link)
+                time.sleep(1)
+                if code != 200:
+                    continue
+                ap = re.search(r"\[Apply for this job\]\(([^)]+)\)", md)
+                job.update({"apply_url": ap.group(1) if ap else page, "employment_type": typ or None,
+                            "language": "ar" if re.search(r"[\u0600-\u06FF]{20,}", md[:600]) else "en",
+                            "description": re.sub(r"\n\s*\n+", "\n", md), "link_verified": 1,
+                            "notes": f"نُشر خلال آخر {days} يوماً (اللوحة لا تعرض التاريخ بالضبط)"})
+                _, state = insert_job(con, job)
+                added += state == "added"
+            tot_found += found
+            tot_added += added
+            con.execute("INSERT INTO runs (run_at,source,query,found,added) VALUES (?,?,?,?,?)",
+                        (now(), "workable_board", f"{q} ({days}d)", found, added))
+            con.commit()
+    print(f"workable_board: relevant titles {tot_found}, added {tot_added}")
+
+
 def cmd_verify(a):
     """Re-check tracked Sabbar and Workable links; mark closed postings as expired."""
     con = db()
@@ -367,7 +422,7 @@ def cmd_verify(a):
     n = 0
     for r in rows:
         expired = bool(r["valid_through"]) and r["valid_through"] < today()
-        if not expired and r["source"] in ("sabbar", "workable"):
+        if not expired and r["source"] in ("workable", "workable_board"):
             code, _ = http_get(r["url"])
             time.sleep(1)
             expired = code in (404, 410)
@@ -390,6 +445,9 @@ def cmd_add(a):
     jobs = json.loads(Path(a.file).read_text(encoding="utf-8"))
     res = {"added": 0, "duplicate": 0, "seen": 0}
     for j in jobs:
+        if any(h in (j.get("url") or "") + (j.get("apply_url") or "") for h in cfg().get("excluded_sources", [])):
+            print("skipped (excluded source):", j.get("url"), file=sys.stderr)
+            continue
         if not j.get("url") or not j.get("title"):
             print("skipped (needs title and url):", j, file=sys.stderr)
             continue
@@ -519,9 +577,9 @@ def cmd_report(a):
     top = con.execute("SELECT * FROM jobs WHERE match_score IS NOT NULL AND status NOT IN "
                       "('excluded','expired','rejected','withdrawn') "
                       "ORDER BY match_score DESC, date_posted DESC LIMIT ?", (c["report_top_n"],)).fetchall()
-    new_today = con.execute("SELECT COUNT(*) FROM jobs WHERE substr(discovered_at,1,10)=?", (date,)).fetchone()[0]
-    total = con.execute("SELECT COUNT(*) FROM jobs").fetchone()[0]
-    excl = con.execute("SELECT COUNT(*) FROM jobs WHERE status IN ('excluded','expired')").fetchone()[0]
+    new_today = con.execute("SELECT COUNT(*) FROM jobs WHERE source!='sabbar' AND substr(discovered_at,1,10)=?", (date,)).fetchone()[0]
+    total = con.execute("SELECT COUNT(*) FROM jobs WHERE source!='sabbar'").fetchone()[0]
+    excl = con.execute("SELECT COUNT(*) FROM jobs WHERE source!='sabbar' AND status IN ('excluded','expired')").fetchone()[0]
     sal = c["salary_target_sar_monthly"]
     L = [f"# التقرير اليومي للوظائف — {date}", "",
          f"- النطاق: {c['country_ar']} (كل المناطق) — الراتب المستهدف {sal['min']:,} إلى {sal['max']:,} ريال شهرياً",
@@ -554,7 +612,7 @@ def cmd_report(a):
     L += [f"- {e['event_date']} — {e['type']} — {e['title']} ({e['company']}): {e['details'] or ''}" for e in ev] \
         or ["لا يوجد جديد."]
     runs = con.execute("SELECT source,COUNT(*) q,SUM(found) f,SUM(added) a FROM runs "
-                       "WHERE substr(run_at,1,10)=? GROUP BY source", (date,)).fetchall()
+                       "WHERE source!='sabbar' AND substr(run_at,1,10)=? GROUP BY source", (date,)).fetchall()
     L += ["", "## مصادر بحث اليوم", ""]
     L += [f"- {r['source']}: {r['q']} استعلام، {r['f'] or 0} نتيجة ذات صلة، {r['a'] or 0} أضيفت" for r in runs] \
         or ["لم يسجل بحث في هذا التاريخ."]
@@ -580,6 +638,7 @@ def main():
     x = s.add_parser("event"); x.add_argument("id", type=int); x.add_argument("type"); x.add_argument("details")
     x.add_argument("--date"); x.set_defaults(f=cmd_event)
     s.add_parser("fetch-workable").set_defaults(f=cmd_fetch_workable)
+    s.add_parser("fetch-board").set_defaults(f=cmd_fetch_board)
     s.add_parser("verify").set_defaults(f=cmd_verify)
     x = s.add_parser("report"); x.add_argument("--date"); x.set_defaults(f=cmd_report)
     s.add_parser("export").set_defaults(f=cmd_export)

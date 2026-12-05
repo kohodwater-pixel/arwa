@@ -1,6 +1,6 @@
 # CANDIDATE PROFILE — ملف المرشح
 
-المصدر الوحيد لهذه البيانات: السيرة الذاتية المرفوعة بتاريخ 2026-12-05 (`Sultan_AlQurashi_CV_Security_PM.docx`). لا يضاف إلى أي سيرة أو خطاب شيء غير موجود هنا. رقم الجوال والبريد في `private/contact.json` (خارج git).
+مصدر هذه البيانات: السيرة الذاتية المرفوعة بتاريخ 2026-12-05 (`Sultan_AlQurashi_CV_Security_PM.docx`) وست شهادات مرفوعة بتاريخ 2026-12-06 (نسخها في `private/certificates/`). لا يضاف إلى أي سيرة أو خطاب شيء غير موجود هنا. رقم الجوال والبريد في `private/contact.json` (خارج git).
 
 ## Identity
 
@@ -79,9 +79,27 @@ Security & Safety Oversight · Project Planning & Execution · Team Supervision 
 - Microsoft Office — Word, Excel (Advanced), PowerPoint
 - English Language Program — Wall Institute (4 months)
 
+## Certificates on file (uploaded 2026-12-06, read from the scans)
+
+| Certificate | Issuer | Length | Date | Type |
+|---|---|---|---|---|
+| Security Officers Course | G4S Specialist Training | 20 days | 25 Feb – 22 Mar 2018 | completion |
+| Security Supervisors Course | G4S Specialist Training | 5 days | 11 – 15 Mar 2018 | completion |
+| Training of Trainers — إعداد المدربين (المدرب المعتمد) | Gulf Board for Human Development (المجلس الخليجي للتنمية البشرية), ref. T36T6/7 | 30 training hours | 5–8 Jumada II 1436 H (≈ March 2015) | pass certificate |
+| "Training 101" Course (Concepts, Skills & Features) | Canada Global Centre (CGC), serial 15-C2400 | 30 hours | 25 – 28 Mar 2015 | participation |
+| "Marketing for Professionals" Course | Canada Global Centre (CGC), serial 15-C1892 | 15 hours | 15 – 17 Mar 2015 | participation |
+| ورشة عمل «التطوير الوظيفي» (Career Development workshop) | مجموعة مرشدون Mentors, sponsored by HRDF (هدف), Madinah | 3 days | 26 – 28 Apr 2015 | attendance |
+| برنامج «تطبيقات الإدارة الحديثة» (Modern Management Applications) | جمعية التوعية والتأهيل الاجتماعي (واعي), Madinah | 3 hours | 27 Jumada I 1436 H (≈ March 2015) | attendance |
+
+**G4S Security Officers modules:** Roles of the Security Officer; Observation & Incident Reporting; Patrolling; Physical Intervention; Use of Site Plans & Maps; Searching; Briefing, Processes & Planning; Conflict Management; Job Assignments & Post Orders; Understanding the Threat; Access Control; Emergency Response & Procedures; Principles of Security; Traffic Control & Parking; Security & Emergency Systems.
+
+**G4S Security Supervisors modules:** Roles of the Security Supervisor; Customer Service; Complex Problem Solving; Communication Skills; Resource & Personnel; Leadership; Incident Management; Decision Making; Team Coaching; Team Behaviour; Critical Thinking; Negotiation Skills; Performance Review; Emergency Services Liaison; Monitoring Staff.
+
+Rules for using them: a course module is training received, not work experience — write "trained in …", never "experienced in …". Attendance and participation certificates are listed as courses, not as professional certifications. Gregorian equivalents of Hijri dates are approximate; use the year only (2015) in a CV. The two G4S courses carry overlapping dates as printed on the certificates. The user named the CGC "Training 101" file «مهارات التصميم التعليمي»; the certificate's own title is "Training 101".
+
 ## What the CV does NOT contain (never to be added)
 
-PMP or any project-management certificate · IATA / GDS (Amadeus, Sabre, Galileo) · travel-agency, ticketing or tour-operations experience · hotel PMS (Opera) · NEBOSH / OSHA / first aid · SAP or other ERP · sales or business-development experience · team sizes or budgets managed · driving licence · nationality.
+PMP or any project-management certificate · IATA / GDS (Amadeus, Sabre, Galileo) · travel-agency, ticketing or tour-operations experience · hotel PMS (Opera) · NEBOSH / OSHA / first aid / CCTV operation · SAP or other ERP · sales or business-development experience · team sizes or budgets managed · driving licence · nationality.
 
 ## Job-search preferences (set by the user on 2026-12-05)
 
@@ -89,6 +107,7 @@ PMP or any project-management certificate · IATA / GDS (Amadeus, Sabre, Galileo
 - Fields: travel and tourism, operations management, project management. Languages: Arabic and English.
 - Titles: see `config/search_config.json`. Similar titles that match the real experience are in scope.
 - No application is sent without the user's explicit approval.
+- **Sabbar is not to be used** as a source or an application channel (user instruction, 2026-12-06).
 
 ## نقاط للتأكيد مع المرشح (قبل إرسال أي سيرة)
 
@@ -96,5 +115,5 @@ PMP or any project-management certificate · IATA / GDS (Amadeus, Sabre, Galileo
 2. **ترتيب الخبرات** في السيرة الأصلية ليس زمنياً (وظيفة 2017–2019 في المرتبة الثانية). السير المخصصة ترتبها من الأحدث إلى الأقدم.
 3. **الجنسية** غير مذكورة، وكثير من الإعلانات «للسعوديين فقط» أو تسأل عن الإقامة.
 4. **جهة الدبلوم** ومدن بعض جهات العمل غير مذكورة.
-5. **الاسم بالعربية** في `private/contact.json` منقول حرفياً من الإنجليزية ويحتاج تأكيد الإملاء.
+5. **الاسم:** العربي «سلطان حسين القرشي» مؤكد من الشهادات. شهادتا G4S تكتبان الاسم بالإنجليزية Sultan Hussan Alqurashi والسيرة تكتبه Sultan Hussein Al-Qurashi — يُوحَّد على إملاء جواز السفر أو الهوية.
 6. **خبرة السفر والسياحة** الفعلية هي خدمات المسافرين في صالات المطار والضيافة، وليست وكالة سفر أو حجوزات؛ الوظائف التي تشترط IATA أو أنظمة الحجز تُقيَّم منخفضة.

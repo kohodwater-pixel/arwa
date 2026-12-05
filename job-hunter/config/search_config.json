@@ -77,40 +77,12 @@
     "مشرف أمن وسلامة",
     "مدير إداري"
   ],
-  "sabbar_role_slugs": [
-    "project-manager",
-    "project-coordinator",
-    "operations-manager",
-    "operations-supervisor",
-    "operations-coordinator",
-    "travel-consultant",
-    "travel-coordinator",
-    "business-development-manager",
-    "airport-operations-supervisor",
-    "customer-experience-manager",
-    "customer-service-supervisor",
-    "customer-service-manager",
-    "guest-relations-supervisor",
-    "administration-manager",
-    "security-supervisor",
-    "duty-manager",
-    "tourism-operations-manager",
-    "travel-operations-manager",
-    "front-office-supervisor",
-    "office-manager"
-  ],
-  "sabbar_extra_paths": [
-    "c-medina",
-    "r-travel-agent",
-    "r-reservation-agent"
-  ],
-  "title_include_regex": "(project|projects|pmo|program(me)?)\\s*(manager|coordinator|administrator|admin|officer|lead|supervisor)|operations?\\s*(manager|supervisor|coordinator|officer|lead)|travel|reservation|ticketing|حجوزات|تذاكر|tourism|touris|airport|airline|passenger|lounge|guest (relations|experience|service)|customer (experience|service|care|success)\\s*(manager|supervisor|lead|team leader)|business development|duty (manager|supervisor)|front office (manager|supervisor)|(security|safety).*(supervisor|manager)|admin(istration|istrative)?\\s*(manager|supervisor)|office manager|hajj|umrah|مشاريع|عمليات|سفر|سياح|مطار|تجربة العملاء|خدمة العملاء|تطوير أعمال|أمن وسلامة|مدير إداري|حج|عمرة",
+  "title_include_regex": "(project|projects|pmo|program(me)?)\\s*(manager|coordinator|administrator|admin|officer|lead|supervisor)|operations?\\s*(manager|supervisor|coordinator|officer|lead)|travel|reservation|ticketing|حجوزات|تذاكر|tourism|touris|airport|airline|passenger|lounge|reception(ist)? supervisor|guest (relations|experience|service)|customer (experience|service|care|success)\\s*(manager|supervisor|lead|team leader)|business development|duty (manager|supervisor)|front office (manager|supervisor)|(security|safety).*(supervisor|manager)|admin(istration|istrative)?\\s*(manager|supervisor)|office manager|hajj|umrah|مشاريع|عمليات|سفر|سياح|مطار|تجربة العملاء|خدمة العملاء|تطوير أعمال|أمن وسلامة|مدير إداري|حج|عمرة",
   "title_exclude_regex": "engineer|nurse|doctor|physician|accountant|chef|cook|driver|technician|developer|software|architect|pharmac|teacher|lawyer|mechanic|electric|civil|hvac|barista|waiter|cashier|restaurant|warehouse|logistics|supply chain|construction|site manager|medical|dental|clinic|laborator|intern\\b|director|senior manager|head of|vice president|\\bvp\\b|chief|مهندس|ممرض|طبيب|محاسب|طباخ|سائق|فني|مطعم|مستودع|باريستا|صيدل",
   "sources": {
     "sabbar": {
-      "mode": "direct_fetch",
-      "base": "https://sabbar.com",
-      "note": "robots.txt allows all; JobPosting structured data with datePosted and salary"
+      "mode": "disabled",
+      "note": "Removed at the user's request on 2026-12-06. Do not search, fetch or cite Sabbar."
     },
     "workable": {
       "mode": "direct_fetch",
@@ -144,13 +116,28 @@
     "company_career_sites": {
       "mode": "web_search_then_fetch_if_allowed",
       "note": "add the host to the environment allowlist when a specific employer site is needed"
+    },
+    "workable_board": {
+      "mode": "direct_fetch",
+      "base": "https://jobs.workable.com",
+      "note": "Public job board; robots.txt and llms.txt allow agent search via /jobs.md. Results capped at 30 per query; no exact posting date, only a day range."
     }
   },
   "workable_companies": [
     "tibah",
+    "golden-elite-catering-services",
     "eramtalent-1",
     "qiddiya-investment-company-1",
-    "seven-7"
+    "seven-7",
+    "ananinja",
+    "jasarapmc",
+    "wethaq-1",
+    "gathern",
+    "madarplatform",
+    "agility",
+    "tha-staffing",
+    "sihamco",
+    "hirefellows"
   ],
   "workable_queries": [
     "coordinator",
@@ -161,5 +148,20 @@
     "travel",
     "project",
     "supervisor"
+  ],
+  "excluded_sources": [
+    "sabbar.com",
+    "sab.bar"
+  ],
+  "board_extra_queries": [
+    "airport",
+    "travel",
+    "tourism",
+    "hospitality supervisor",
+    "security supervisor",
+    "administrator",
+    "guest relations",
+    "reservations",
+    "Hajj Umrah"
   ]
 }
