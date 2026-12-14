@@ -71,3 +71,4 @@
 - Brand: «لبيه» — logo text «شركة لبيه السريع التجارية» / "LABIH FAST LOGISTICS"; line «نقل سريع • خدمات آمنة • توصيل بثقة». Logo supplied as a raster inside a PDF (1254×860), no vector.
 - Project: company profile, logistics (orders and parcels delivery). Brief: `01-brief/brief.md`. Status: waiting for the owner's facts; nothing designed yet.
 - Decision log: 2026-12-14 — owner allows the OTLOBNY profile's structure/logistics wording as a starting point and the use of partner logos held in other client folders, for this project.
+- 2026-12-14 — CLIENT-CONFIRMED: Keeta, Jahez and HungerStation are delivery PLATFORMS Labih works with; Loomi, Hippo, The End, Shawarma Laila and Tasty.SA are «شركاء النجاح». Tasty.SA logo received. Bilingual AR+EN, A4 landscape like the OTLOBNY profile.
