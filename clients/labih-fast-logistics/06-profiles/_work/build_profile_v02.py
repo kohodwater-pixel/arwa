@@ -539,7 +539,7 @@ crows = (crow('phone', 'الهاتف', 'Phone', f'<bdi dir="ltr" class="ltr">{PH
          + crow('pin', 'المدينة', 'City', '<span class="ar ct-city">المدينة المنورة</span><span class="en ct-city-en">Al Madinah Al Munawwarah</span>'))
 pages.append(f'''<section class="page">{svg_layer(panel, defs)}{chrome(11, 'تواصل معنا', 'Contact', en_left=146)}
 {title('تواصل معنا', 'Contact', en_left=146)}
-<div class="a cts" style="left:146mm;top:66mm;width:133mm">{crows}</div>
+<div class="a cts" style="left:146mm;top:56mm;width:133mm">{crows}</div>
 </section>''')
 
 # ================================================================== 12 BACK COVER
@@ -601,15 +601,16 @@ h1{{font-weight:800;line-height:1.25;white-space:nowrap}}
 .cv-en{{font-size:22pt;font-weight:700;color:{BLUE};line-height:1.3;margin-top:1mm}}
 .cv-tag{{font-size:9.5pt;color:{GREY};margin-top:4mm}}
 .bk-city{{left:0;width:297mm;text-align:center!important;font-size:10.5pt;font-weight:500;color:{BLUE};line-height:1.6}}
-.ct{{display:grid;grid-template-columns:34mm 1fr 30mm 11mm;column-gap:5mm;align-items:center;min-height:28mm;border-top:.3mm solid {B100}}}
+.ct{{display:grid;grid-template-columns:1fr 1fr 11mm;grid-template-areas:"en ar ic" "v v ic";column-gap:5mm;row-gap:1.5mm;align-items:center;padding:5mm 0;border-top:.3mm solid {B100}}}
+.ct .ct-en{{grid-area:en}} .ct .ct-ar{{grid-area:ar}} .ct .pt-ic{{grid-area:ic}} .ct .ct-v{{grid-area:v}}
 .ct:last-child{{border-bottom:.3mm solid {B100}}}
 .cts{{direction:ltr}}
 .ct-en{{font-size:10pt;font-weight:500;color:{GREY};letter-spacing:.02em}}
 .ct-ar{{font-size:13pt;font-weight:700;line-height:1.6}}
-.ct-v{{text-align:center;font-size:17pt;font-weight:700;color:{NAVY};line-height:1.4}}
+.ct-v{{text-align:center;font-size:19pt;font-weight:700;color:{NAVY};line-height:1.4}}
 .ct-v .ltr{{direction:ltr;unicode-bidi:isolate;white-space:nowrap}}
-.ct-city{{display:block;font-size:17pt;font-weight:700;line-height:1.6;text-align:center}}
-.ct-city-en{{display:block;font-size:11pt;font-weight:500;color:{BLUE};text-align:center}}
+.ct-city{{display:block;font-size:19pt;font-weight:700;line-height:1.6;text-align:center}}
+.ct-city-en{{display:block;white-space:nowrap;font-size:11pt;font-weight:500;color:{BLUE};text-align:center}}
 .bk-tag{{left:0;width:297mm;text-align:center!important;font-size:10pt;color:{GREY}}}
 /* contents */
 .toc-n{{right:18mm;font-size:20pt;font-weight:800;color:{BLUE};line-height:1}}
