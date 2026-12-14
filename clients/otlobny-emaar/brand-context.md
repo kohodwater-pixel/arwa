@@ -170,3 +170,4 @@
 
 - 2026-12-14 — MoFA deck: the client supplied the ministry's logo file and the site: «فرع وزارة الخارجية الجديد بالمدينة المنورة» (حي المبعوث، المدينة المنورة). v03: the logo goes into the fixed slot (unaltered), and the project is titled for the Madinah branch.
 - 2026-12-14 — MoFA deck v03 sent to the client (`07-presentations/mofa-project/otlobny-emaar_project-proposal_mofa_ar_v03.pdf`): ministry logo (pixel-identical to the supplied file) on the cover and in every inner header; project titled «مشروع صيانة ونظافة مبنى فرع وزارة الخارجية بالمدينة المنورة». Open points of v02 unchanged.
+- 2026-12-14 — MoFA deck: the client sent a new female-cleaner uniform image (front view) with no text; taken as the replacement for the watermarked sample he was told about. v04.
