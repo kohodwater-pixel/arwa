@@ -1,0 +1,4 @@
+IoU: 0.9949
+mismatch_px_share: 0.0051
+max_deviation_native_px: 1.25
+p99_deviation_native_px: 1.0
