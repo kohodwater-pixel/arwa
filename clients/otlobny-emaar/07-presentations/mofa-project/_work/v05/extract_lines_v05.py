@@ -3,6 +3,8 @@ PowerPoint export glitches: lam-alef order, out-of-place space glyphs, and
 side-by-side cells merged into one line. Applies ONLY hamza / alif-maqsura
 spelling fixes (client allowed), each logged."""
 import json, re, pymupdf
+import os
+os.chdir(os.path.dirname(os.path.abspath(__file__)))
 SRC = '../../../../_originals/client-uploads_2026-12-14/otlobny_project-proposal_fakeeh-hospital_2025-2026_original.pdf'
 ALEFS = 'اأإآ'
 FIX = {  # whole-word, hamza / alif maqsura only
@@ -38,18 +40,23 @@ for pn, p in enumerate(d, 1):
                 if chars[i][0] in ALEFS and abs(chars[i][1][2] - chars[i][1][0]) < 0.05 and chars[i + 1][0] == 'ل':
                     chars[i], chars[i + 1] = chars[i + 1], chars[i]; chars[i + 1][1] = [chars[i][1][0], chars[i][1][1], chars[i][1][0], chars[i][1][3]]; i += 2; continue
                 i += 1
-            # rebuild spacing from geometry: the export emits space glyphs out of
-            # place, but the visible gap stays where the word break is
-            ink = [ch for ch in chars if ch[0] != ' ']
-            chars = []
-            for ch in ink:
-                if chars:
-                    prv = chars[-1]
-                    if prv[0] != ' ' and abs(ch[1][2] - ch[1][0]) > 0.05:
-                        gap = prv[1][0] - ch[1][2]
-                        if gap > 0.12 * ch[2]['size'] and gap < 25:
-                            chars.append([' ', [ch[1][2], ch[1][1], prv[1][0], ch[1][3]], ch[2]])
-                chars.append(ch)
+            # spacing: keep space glyphs that sit between their neighbours; drop
+            # misplaced ones, and restore a space where a visible gap remains
+            keep = []
+            for i, ch in enumerate(chars):
+                if ch[0] == ' ':
+                    prv = next((c for c in reversed(chars[:i]) if c[0] != ' '), None)
+                    nxt = next((c for c in chars[i + 1:] if c[0] != ' '), None)
+                    tol = max(0.8, 0.1 * ch[2]['size'])
+                    if prv and nxt and ch[1][2] <= prv[1][0] + tol and ch[1][0] >= nxt[1][2] - tol:
+                        keep.append(ch)
+                    continue
+                if keep and keep[-1][0] != ' ' and abs(ch[1][2] - ch[1][0]) > 0.05:
+                    gap = keep[-1][1][0] - ch[1][2]
+                    if 0.12 * ch[2]['size'] < gap < 25:
+                        keep.append([' ', [ch[1][2], ch[1][1], keep[-1][1][0], ch[1][3]], ch[2]])
+                keep.append(ch)
+            chars = keep
             # split into segments at large gaps (side-by-side cells)
             segs = [[]]
             for ch in chars:
