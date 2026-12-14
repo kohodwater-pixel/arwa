@@ -463,7 +463,7 @@ pages.append(f'''<section class="page">{svg_layer(art)}{chrome(8, 'كيف نعم
 FLEET = 'assets/photos/photo_fleet_scooter-car-van_2026-12-14.png'      # 1920x819, white ground
 fw_mm = W - 36                                                          # 261 mm -> 1920 px = 187 ppi
 fs = fw_mm / 1920
-f_top = 44
+f_top = 48
 floor_y = f_top + 648 * fs                                              # just under the tyres (image px 648)
 art = (f'<polygon points="{slant_poly(18 + 12, W - 18 + 12, floor_y, floor_y + 30)}" fill="{B050}"/>'
        + speed_lines(W - 22, floor_y + 22, 34, 1.8, 4.0))
@@ -623,7 +623,9 @@ h1{{font-weight:800;line-height:1.25;white-space:nowrap}}
 .cv-ar{{font-size:38pt;font-weight:800;line-height:1.3}}
 .cv-en{{font-size:22pt;font-weight:700;color:{BLUE};line-height:1.3;margin-top:1mm}}
 .cv-tag{{font-size:9.5pt;color:{GREY};margin-top:4mm}}
-.fleet{{mix-blend-mode:multiply}}
+.fleet{{mix-blend-mode:multiply;
+  -webkit-mask-image:linear-gradient(to right,transparent 0,#000 5mm,#000 calc(100% - 4.5mm),transparent 100%),linear-gradient(to bottom,transparent 0,#000 22mm,#000 calc(100% - 10mm),transparent 100%);
+  -webkit-mask-composite:source-in;mask-composite:intersect}}
 .fl{{width:50mm;text-align:center!important}}
 .fl-ar{{display:block;font-size:13pt;font-weight:700;line-height:1.6;text-align:center}}
 .fl-en{{display:block;font-size:9.5pt;font-weight:500;color:{GREY};text-align:center}}
