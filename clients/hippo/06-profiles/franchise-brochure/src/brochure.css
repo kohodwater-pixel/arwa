@@ -278,3 +278,7 @@ h1{font-weight:800;font-size:60pt;line-height:1.2;white-space:nowrap;margin-top:
    one Arabic line at 48pt would run under the sandwich; 54pt on two lines was tried and brought the dots of «ش» to 1.7 mm under the logo tab, so the size stays.
    page-2 closing .big: the Arabic now sits on ONE line, a little larger, about as wide as the sentence under it; English stays on two lines. */
 .ar .end .big{font-size:38pt;line-height:1.3;margin-bottom:.6mm}
+
+/* v10 (relayed request 2026-12-17): draft tag removed; one phone number; second Riyadh branch shown as an outlined «قريبًا» / "Coming soon" chip.
+   .soon = same pill as an open branch (.bp) but outlined and unfilled, so it does not read as a branch name. Solid line: dashed is this file's mark for "proposed / to be supplied". */
+.bp.soon{background:transparent;color:var(--black);box-shadow:inset 0 0 0 .45mm var(--black)}
