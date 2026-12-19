@@ -282,3 +282,10 @@ h1{font-weight:800;font-size:60pt;line-height:1.2;white-space:nowrap;margin-top:
 /* v10 (relayed request 2026-12-17): draft tag removed; one phone number; second Riyadh branch shown as an outlined «قريبًا» / "Coming soon" chip.
    .soon = same pill as an open branch (.bp) but outlined and unfilled, so it does not read as a branch name. Solid line: dashed is this file's mark for "proposed / to be supplied". */
 .bp.soon{background:transparent;color:var(--black);box-shadow:inset 0 0 0 .45mm var(--black)}
+
+/* v11 (relayed request 2026-12-19): the six «مقترح — يُعتمد من العميل» / "Proposed — to be confirmed" tags are removed from page 2.
+   The steps heading keeps its place (the tag sat beside it). In the two lists the tag sat UNDER the heading (about 6-8 mm):
+   the block moves down 4.5 mm and the Arabic heading gets a little more air, so the lists end where they did and the white band stays balanced. */
+.lists{top:99.5mm;height:56mm}
+.ar .lists .hd{margin-bottom:3mm}
+.en .lists .hd{margin-bottom:3.7mm}
