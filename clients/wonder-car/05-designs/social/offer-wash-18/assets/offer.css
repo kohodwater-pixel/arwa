@@ -1,0 +1,25 @@
+/* Wonder Car — offer-wash-18 post system (shared) */
+@font-face { font-family: "Cairo"; src: url("../../../../../../assets/fonts/cairo/Cairo[slnt,wght].ttf") format("truetype"); font-weight: 200 1000; }
+/* Official Saudi riyal sign (U+20C1) as drawn in IBM Plex Sans */
+@font-face { font-family: "RiyalSign"; src: url("../../../../../../assets/fonts/ibmplexsans-static/IBMPlexSans-Bold.ttf") format("truetype"); unicode-range: U+20C1; }
+
+:root {
+  --red: #BD2025;      /* logo red, sampled from the letterhead vector */
+  --red-deep: #7E1216;
+  --black: #0A0B0C;
+  --ink: #16181A;
+  --white: #FFFFFF;
+  --paper: #F4F4F3;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 1080px; height: 1350px; overflow: hidden; }
+body { font-family: "Cairo", sans-serif; direction: rtl; -webkit-font-smoothing: antialiased; }
+.post { position: relative; width: 1080px; height: 1350px; overflow: hidden; }
+.abs { position: absolute; }
+.logo { position: absolute; top: 64px; left: 64px; width: 250px; display: block; }
+.riyal { font-family: "RiyalSign"; font-weight: 700; line-height: 1; }
+.num { font-family: "Cairo"; font-weight: 900; line-height: 1; direction: ltr; unicode-bidi: isolate; }
+.cta { font-weight: 700; white-space: nowrap; }
+/* the logo's three slanted bars, re-used as the system's only graphic device */
+.bars { position: absolute; display: flex; gap: 0; }
+.bars i { display: block; transform: skewX(20deg); }

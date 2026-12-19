@@ -1,0 +1,47 @@
+[
+  {
+    "name": "loogman",
+    "url": "https://www.adsoftheworld.com/media/print/loogman_carwash_pigeon",
+    "title": "403 Forbidden",
+    "lang": " / dir=ltr",
+    "fonts": [
+      "Times New Roman"
+    ],
+    "textColours": [
+      "rgb(0, 0, 0)"
+    ],
+    "backgroundColoursByArea": [],
+    "screenshot": "/home/user/arwa/clients/wonder-car/02-research/_work/adref/loogman.png",
+    "ok": true
+  },
+  {
+    "name": "dubaimetro",
+    "url": "https://www.adsoftheworld.com/campaigns/stop-34f61c60-0944-440e-a4b8-37b1874f4446",
+    "title": "403 Forbidden",
+    "lang": " / dir=ltr",
+    "fonts": [
+      "Times New Roman"
+    ],
+    "textColours": [
+      "rgb(0, 0, 0)"
+    ],
+    "backgroundColoursByArea": [],
+    "screenshot": "/home/user/arwa/clients/wonder-car/02-research/_work/adref/dubaimetro.png",
+    "ok": true
+  },
+  {
+    "name": "aura",
+    "url": "https://www.adsoftheworld.com/campaigns/bird-poop-8e8884f9-b74a-4f5c-88e1-4c6b446b9ee2",
+    "title": "403 Forbidden",
+    "lang": " / dir=ltr",
+    "fonts": [
+      "Times New Roman"
+    ],
+    "textColours": [
+      "rgb(0, 0, 0)"
+    ],
+    "backgroundColoursByArea": [],
+    "screenshot": "/home/user/arwa/clients/wonder-car/02-research/_work/adref/aura.png",
+    "ok": true
+  }
+]
