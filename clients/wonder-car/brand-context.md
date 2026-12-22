@@ -77,3 +77,6 @@
 - 2026-12-22 — Year-end package posts requested (five packages, luxury look). Brief: `01-brief/brief_year-end-packages_2026-12-22.md`. Warranty post held pending the client's own warranty facts.
 - 2026-12-22 — Year-end package posts v01 (thermal, economy, silver, gold, diamond; 2160×2700 and 1080×1350) sent. Zones follow the client's references — CLIENT TO CONFIRM they match what Wonder Car sells (incl. lamps in thermal/economy). Designer found cutout defects in offer-wash-18 v02 (red spot on price, specks on light); v03 with the clean cutout ordered.
 - 2026-12-22 — Offer-wash-18 posts v03 sent (v02 designs with the clean SUV cutout; v02 archived). Not reviewed independently; not approved yet.
+- 2026-12-22 — Client asks for an EMPTY story-size (1080×1920) offer template in Wonder Car identity, structured like the reference he sent (headline, main offer, package list, prices by car size, car, contacts, logo). Content to come from the client; nothing is written into it meanwhile.
+- 2026-12-22 — Client: the story offer is for the end of the year («العرض بمناسبة نهاية العام»). Template also issued with the headline «عروض نهاية العام» / «في وندر كار» only.
+- 2026-12-22 — Story offer template v01 sent (empty, and with the year-end headline only). Waiting for the client's content. Limits: list rows ~30 characters, 8 rows, 3 price rows, contacts 3 lines.

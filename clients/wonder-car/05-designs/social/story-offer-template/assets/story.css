@@ -1,0 +1,37 @@
+@font-face{font-family:Cairo;src:url("../../../../../../assets/fonts/cairo/Cairo[slnt,wght].ttf");font-weight:200 1000}
+:root{--red:#BD2025;--hi:#D9292F;--deep:#6E0F13;--line:rgba(255,255,255,.16)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden}
+.story{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:Cairo,sans-serif;direction:rtl;color:#fff;
+ background:radial-gradient(70% 16% at 34% 71%,#3b3b42 0%,rgba(27,27,31,.6) 55%,rgba(8,8,10,0) 100%),radial-gradient(75% 22% at 50% 21%,rgba(120,18,22,.38),rgba(7,7,9,0) 100%),#070709}
+.story>*{position:absolute}
+.scene{left:0;top:0;width:1080px;height:1920px}
+.car{left:-130px;top:1112px;width:684px}
+
+/* ---------- SLOTS: put the text inside the element, styles are ready ---------- */
+/* headline: 2 lines as is; add class "three" for 3 lines */
+.headline{left:64px;right:64px;top:232px;height:310px;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:900;font-size:114px;line-height:1.2}
+.headline.three{font-size:77px;line-height:1.24}
+.tag{left:360px;width:360px;top:576px;height:62px;padding-bottom:7px;border-radius:31px;background:linear-gradient(180deg,var(--hi),var(--red) 55%,#98181D);box-shadow:inset 0 1px 0 rgba(255,255,255,.28),0 10px 34px rgba(189,32,37,.38);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:34px;line-height:1.5;white-space:nowrap}
+.glass{background:linear-gradient(180deg,rgba(255,255,255,.085),rgba(255,255,255,.03));border:1.5px solid var(--line);box-shadow:inset 0 1px 0 rgba(255,255,255,.12)}
+.offer{left:64px;right:64px;top:664px;height:206px;border-radius:26px}
+.offer>*{position:absolute}
+.offer-title{right:32px;width:440px;top:14px;height:98px;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:62px;line-height:1.4;white-space:nowrap}
+.offer-sub{right:32px;width:440px;top:112px;height:80px;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:600;font-size:27px;line-height:1.45;color:rgba(255,255,255,.86)}
+.discount{left:32px;width:380px;top:12px;height:182px;display:flex;align-items:center;justify-content:center;direction:ltr;font-weight:900;font-size:150px;line-height:1;color:#fff}
+.divider{left:458px;top:34px;width:34px;height:138px}
+.price{left:64px;width:464px;height:60px;border-radius:16px}
+.price-1{top:900px}.price-2{top:972px}.price-3{top:1044px}
+.price-label{position:absolute;right:0;width:270px;height:100%;padding-right:24px;display:flex;align-items:center;font-weight:700;font-size:30px;line-height:1.5;white-space:nowrap}
+.price-value{position:absolute;left:-1.5px;top:-1.5px;width:188px;height:60px;border-radius:16px;background:linear-gradient(180deg,var(--hi),var(--red) 55%,#98181D);box-shadow:inset 0 1px 0 rgba(255,255,255,.28);display:flex;align-items:center;justify-content:center;direction:ltr;font-weight:900;font-size:40px;line-height:1;white-space:nowrap}
+.package{right:64px;width:452px;top:900px;height:560px;border-radius:26px;overflow:hidden;background:linear-gradient(165deg,#C9242A 0%,#A81A1F 38%,var(--deep) 100%);box-shadow:inset 0 1.5px 0 rgba(255,255,255,.3),0 26px 60px rgba(0,0,0,.55)}
+.package-title{height:92px;background:rgba(0,0,0,.30);border-bottom:1.5px solid rgba(255,255,255,.2);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:44px;line-height:1.5;white-space:nowrap}
+.list{list-style:none;padding:8px 26px 0}
+.row{height:56px;display:flex;align-items:center;gap:16px;border-bottom:1px solid rgba(255,255,255,.15);font-weight:600;font-size:27px;line-height:1.5;white-space:nowrap}
+.row:last-child{border-bottom:0}
+.row::before{content:"";flex:none;width:9px;height:22px;background:#fff;opacity:.9;transform:skewX(16deg)}
+.foot{left:64px;right:64px;top:1500px;height:1px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.28) 15%,rgba(255,255,255,.28) 85%,transparent)}
+.badge{right:104px;top:1522px;width:136px;height:136px;border-radius:50%;border:3px solid var(--red);outline:1.5px solid rgba(255,255,255,.3);outline-offset:-13px;background:radial-gradient(circle at 50% 30%,#2a2a2f,#0d0d0f);display:flex;align-items:center;justify-content:center;text-align:center;font-weight:800;font-size:25px;line-height:1.3}
+.logo{left:410px;top:1552px;width:260px}
+/* contacts: up to 3 lines */
+.contacts{left:64px;width:284px;top:1530px;height:120px;border-radius:20px;display:flex;align-items:center;justify-content:center;text-align:center;direction:ltr;font-weight:700;font-size:26px;line-height:1.35}
