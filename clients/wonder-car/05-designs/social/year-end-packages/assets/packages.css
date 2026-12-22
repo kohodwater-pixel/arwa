@@ -1,0 +1,15 @@
+@font-face{font-family:Cairo;src:url("../../../../../../assets/fonts/cairo/Cairo[slnt,wght].ttf");font-weight:200 1000}
+*{margin:0;padding:0;box-sizing:border-box}html,body{width:1080px;height:1350px;overflow:hidden}
+.post{position:relative;width:1080px;height:1350px;overflow:hidden;font-family:Cairo;direction:rtl;color:#fff;
+ background:radial-gradient(62% 30% at 50% 66%,#34343a 0%,#1b1b1f 45%,rgba(8,8,10,0) 100%),#070709}
+.post>*{position:absolute}
+.beams{left:0;top:0;width:1080px;height:1350px}
+.floor{left:0;right:0;top:1010px;bottom:0;background:linear-gradient(180deg,rgba(7,7,9,0),rgba(26,26,30,.9) 35%,#0b0b0d 100%)}
+.logo{left:72px;top:72px;width:250px}
+.camp{right:72px;top:66px;font-weight:700;font-size:46px;line-height:1.7;white-space:nowrap}
+.rule{left:72px;right:72px;top:176px;height:1px;background:rgba(255,255,255,.22)}
+.kind{left:0;right:0;top:216px;text-align:center;font-weight:500;font-size:76px;line-height:1.5}
+.name{left:0;right:0;top:300px;text-align:center;font-weight:900;font-size:158px;line-height:1.5;white-space:nowrap}
+.long{font-size:142px;top:312px}
+.tier{left:474px;top:560px;width:132px;height:26px}
+.stage{left:10px;top:660px;width:1060px}
