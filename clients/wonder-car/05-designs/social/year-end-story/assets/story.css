@@ -72,3 +72,4 @@ li::before{content:"";flex:none;background:#E2373D;transform:skewX(16deg)}
 .one .name{top:440px;font-size:110px}
 .one .tier{top:576px;font-size:50px}
 .one .desc{top:646px;font-size:35px}
+.foot .follow{direction:ltr}

@@ -88,3 +88,4 @@
 - 2026-12-22 — Year-end stories v01 sent (all-packages, elite-start, elite-front, elite-full; 2160×3840 and 1080×1920). Text checked against the content file. Open with the client: which panels 'quarter' and 'half' front cover (red zones are the designer's reading); «طبقتان نانو سيراميك» is in START and FRONT but not FULL (as written by the client); no contact details supplied. Not reviewed independently; not approved yet.
 - 2026-12-22 — Client revision on the year-end stories: logo to the top, bigger and clearer; headline a little smaller; add phone 0566707043 and «تابعونا على حسابات التواصل» wondercar.med. Social handle recorded: wondercar.med.
 - 2026-12-22 — Year-end stories v02 sent (logo top and larger, headline smaller, phone and follow line added; v01 archived). Not reviewed independently; not approved yet.
+- 2026-12-22 — Year-end stories v03 sent: follow line in English ("Follow us on social media wondercar.med"); v02 archived. Not approved yet.

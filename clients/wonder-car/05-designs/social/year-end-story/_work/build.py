@@ -26,9 +26,9 @@ step=lambda n:'<div class="step">'+''.join(f'<i{" class=on" if j<n else ""}></i>
 badge='<div class="badge"><span class="a">ضمان</span><span class="b">10</span><span class="c">سنوات</span></div>'
 logo='<img class="logo" src="assets/wonder-car_logo_white_en_v01.svg" alt="Wonder Car">'
 ICON='<svg viewBox="0 0 24 24"><rect width="24" height="24" rx="7" fill="#BD2025"/><path transform="translate(4.4 4.4) scale(.633)" fill="#fff" d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1z"/></svg>'
-foot=f'<div class="foot"><div class="row"><p>{LINE}</p><div class="phone">{ICON}<span>0566707043</span></div></div><div class="row follow"><span>تابعونا على حسابات التواصل</span><b>wondercar.med</b></div></div>'
+foot=f'<div class="foot"><div class="row"><p>{LINE}</p><div class="phone">{ICON}<span>0566707043</span></div></div><div class="row follow"><span>Follow us on social media</span><b>wondercar.med</b></div></div>'
 def save(n,cls,body):
-    open(f'wonder-car_year-end-story_{n}_ar_v02.html','w').write(f'<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>Wonder Car</title>\n<link rel="stylesheet" href="assets/story.css"></head><body><div class="story {cls}">\n{body}\n</div></body></html>')
+    open(f'wonder-car_year-end-story_{n}_ar_v03.html','w').write(f'<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>Wonder Car</title>\n<link rel="stylesheet" href="assets/story.css"></head><body><div class="story {cls}">\n{body}\n</div></body></html>')
 cards=''.join(f'<div class="panel p{i}"><div class="who">{step(i)}<div class="en">{k}</div><div class="tier">{P[k]["tier"]}</div><div class="desc">{P[k]["desc"]}</div></div>{ul(k)}{price(k)}</div>\n' for i,k in enumerate(P,1))
 save('all-packages','all',scene(620,350)+logo+car('none',90,516,468,'filter:brightness(1.12);')+f'<div class="t head">{CAMP}</div>'+badge+'<div class="scope">لجميع الباقات</div>'+cards+foot)
 for k,v in P.items():

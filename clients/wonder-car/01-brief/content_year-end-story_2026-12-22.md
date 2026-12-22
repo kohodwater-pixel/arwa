@@ -51,3 +51,4 @@ The tier line sits with the package name; the coverage line (حماية ربع �
 - Headline «عروض نهاية العام»: a little smaller (or another typeface).
 - Contact: 0566707043
 - Line: «تابعونا على حسابات التواصل» + wondercar.med
+- Client (later): the follow line in English → "Follow us on social media wondercar.med" (agency wording of the English line).
