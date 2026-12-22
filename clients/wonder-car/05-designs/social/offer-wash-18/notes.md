@@ -1,6 +1,6 @@
 # Wonder Car — offer posts, wash 18 SAR
 
-Current version: **v02** (2026-12-19). v01 (built on the client's earlier dark photo) is in `_archive/`, with the reason recorded there.
+Current version: **v03** (2026-12-22): same designs as v02, with the car swapped for the clean cutout `assets/wonder-car_photo_black-suv_cutout-clean_logo-plate.png` (made by `../year-end-packages/_work/zones.py`). The v02 cutout had roof specks and a hole in the bumper trim, so the cutout check described below was wrong. Rebuild with `_work/build_v03.py` and `VER=v03`. v02 is in `_archive/`. v01 (built on the client's earlier dark photo) is in `_archive/`, with the reason recorded there.
 
 ## v02: what changed
 The client sent a new car image («حط هذي السيارة ابدع»): a black SUV, three-quarter front view (`_originals/photo_black-suv_client_2026-12-19.png`). This car is now the hero of all four posts. The earlier dark photo is no longer used.
