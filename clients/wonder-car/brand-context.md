@@ -89,3 +89,4 @@
 - 2026-12-22 — Client revision on the year-end stories: logo to the top, bigger and clearer; headline a little smaller; add phone 0566707043 and «تابعونا على حسابات التواصل» wondercar.med. Social handle recorded: wondercar.med.
 - 2026-12-22 — Year-end stories v02 sent (logo top and larger, headline smaller, phone and follow line added; v01 archived). Not reviewed independently; not approved yet.
 - 2026-12-22 — Year-end stories v03 sent: follow line in English ("Follow us on social media wondercar.med"); v02 archived. Not approved yet.
+- 2026-12-22 — White-background version of the combined year-end story sent (all-packages-light v03). Not approved yet.
