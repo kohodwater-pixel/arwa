@@ -6,3 +6,5 @@ Copy: read by build.py from 01-brief/content_year-end-story_2026-12-22.md (conta
 Zones: START = bumper, front part of bonnet and wings. FRONT = bumper, full bonnet, front wings, mirrors. FULL = whole painted body. Glass is red on all three (full thermal tint).
 Assumption: the exact panels covered by "quarter" and "half" front are not confirmed by the client.
 Light version (v03): all-packages-light, white background with the full-colour logo. Built by _work/build_light.py from the dark v03 HTML plus assets/story-light.css, exported with _work/render_light.cjs. FULL is a near-black card so it stays the strongest step on white.
+
+New Year editions (_new-year): same content with fireworks, confetti, sparkles, a glint on the car and one "2027" motif, all drawn in code. Built by year-end-story/_work/new_year.py, exported with render_new-year.cjs there (covers both folders).
