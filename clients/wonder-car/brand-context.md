@@ -90,3 +90,5 @@
 - 2026-12-22 — Year-end stories v02 sent (logo top and larger, headline smaller, phone and follow line added; v01 archived). Not reviewed independently; not approved yet.
 - 2026-12-22 — Year-end stories v03 sent: follow line in English ("Follow us on social media wondercar.med"); v02 archived. Not approved yet.
 - 2026-12-22 — White-background version of the combined year-end story sent (all-packages-light v03). Not approved yet.
+- 2026-12-22 — Client content for a year-end wash/polish offer: الغسيل 20.27 ريال; تلميع الخارجي 227 ريال. (The earlier 18 SAR wash posts are a different offer.)
+- 2026-12-22 — Year-end wash/polish story v01 sent (dark and light). Client to confirm 20.27 and the wording «تلميع الخارجي». Not approved yet.
