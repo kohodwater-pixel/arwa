@@ -48,3 +48,27 @@ li::before{content:"";flex:none;background:#E2373D;transform:skewX(16deg)}
 .one .pricebox{width:396px;font-size:122px;gap:12px}.one .r{font-size:58px;margin-top:38px}
 .one ul{right:40px;left:432px}
 .one li{height:63px;font-size:34px;gap:16px;border-bottom:1px solid rgba(255,255,255,.14)}.one li:last-child{border-bottom:0}.one li::before{width:9px;height:22px}
+/* v02: logo leads at the top, contact footer */
+.logo{left:310px;top:250px;width:460px}
+.foot{top:1540px;height:auto;display:block}
+.foot .row{display:flex;align-items:center;justify-content:space-between;height:66px}
+.foot p{font-size:44px;line-height:1.5;padding:0}
+.foot .phone{display:flex;direction:ltr;align-items:center;gap:14px;font-weight:800;font-size:46px;line-height:1.5}
+.foot .phone svg{width:46px;height:46px}
+.foot .follow{justify-content:center;gap:16px;height:58px;margin-top:6px;border-top:1.5px solid rgba(255,255,255,.2);font-weight:600;font-size:32px;line-height:1.5}
+.foot .follow b{direction:ltr;unicode-bidi:isolate;font-weight:800;font-size:36px}
+.all .head{top:382px;font-size:86px}
+.all .badge{right:104px;top:530px;transform:scale(.94);transform-origin:50% 0}.all .scope{top:698px}
+.all .p1{top:766px;height:226px}.all .p2{top:1006px;height:252px}.all .p3{top:1272px;height:252px}
+.one .camp{top:376px;font-size:54px}
+.one .name{top:432px;font-size:116px}
+.one .tier{top:572px;font-size:52px}
+.one .desc{top:645px;font-size:36px}
+.one .badge{top:690px}
+.one .panel{top:1124px;height:398px}
+.logo{left:325px;top:246px;width:430px}
+.all .head{top:370px;font-size:85px}
+.one .camp{top:388px;font-size:48px}
+.one .name{top:440px;font-size:110px}
+.one .tier{top:576px;font-size:50px}
+.one .desc{top:646px;font-size:35px}

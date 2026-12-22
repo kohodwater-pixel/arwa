@@ -45,3 +45,9 @@ ELITE START – حماية أساسية.
 ELITE FRONT – حماية متقدمة.
 ELITE FULL – حماية شاملة.
 The tier line sits with the package name; the coverage line (حماية ربع الواجهة / حماية نصف الواجهة / حماية كاملة للسيارة) stays as given earlier.
+
+## Client revision (2026-12-22), verbatim: «ليش اللوقو مو فوق وصغر الكلمة شوية ولا غير الخط وخلي اللوقو بشكل اوضح فوق واكبر / وحط ارقام التواصل 0566707043 / وحط تابعونا على حسابات التواصل wondercar.med»
+- Logo: at the top, larger and clearer.
+- Headline «عروض نهاية العام»: a little smaller (or another typeface).
+- Contact: 0566707043
+- Line: «تابعونا على حسابات التواصل» + wondercar.med
