@@ -1,0 +1,7 @@
+const {chromium}=require('playwright'),fs=require('fs'),path=require('path');(async()=>{const b=await chromium.launch(),d=path.resolve(__dirname,'..');
+const src=fs.readFileSync(d+'/../../../01-brief/content_year-end-story_2026-12-22.md','utf8');
+for(const n of ['all-packages','elite-start','elite-front','elite-full'])for(const s of [1,2]){const p=await b.newPage({viewport:{width:1080,height:1920},deviceScaleFactor:s});p.on('requestfailed',r=>console.log('FAILED',r.url()));
+const f=d+`/wonder-car_year-end-story_${n}_ar_v01`;await p.goto('file://'+f+'.html');await p.evaluate(()=>document.fonts.ready);await p.waitForTimeout(300);
+if(s==1){const r=await p.evaluate(()=>{const o=[];const w=document.createTreeWalker(document.querySelector('.story'),4);while(w.nextNode()){const t=w.currentNode;if(!t.data.trim())continue;const g=document.createRange();g.selectNodeContents(t);const q=g.getBoundingClientRect(),c=(t.parentElement.closest('ul,.who,.pricebox,.badge')||document.querySelector('.foot')).getBoundingClientRect();o.push([t.data,q.left>=c.left+(t.parentElement.closest('.pricebox')?12:0)&&q.right<=c.right+1,Math.round(q.width),parseFloat(getComputedStyle(t.parentElement).fontSize)])}return o});
+console.log('\n'+n);for(const [t,fit,w,z] of r)console.log(t=='\u20C1'?'riyal':src.includes(t)?'in-file':'NOT-IN-FILE',fit?'fits':'TOO-WIDE',w,z,'|',t)}
+await p.screenshot({path:f+(s==2?'@2x':'')+'.png'});await p.close()}await b.close()})()
