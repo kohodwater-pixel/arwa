@@ -93,3 +93,4 @@
 - 2026-12-22 — Client content for a year-end wash/polish offer: الغسيل 20.27 ريال; تلميع الخارجي 227 ريال. (The earlier 18 SAR wash posts are a different offer.)
 - 2026-12-22 — Year-end wash/polish story v01 sent (dark and light). Client to confirm 20.27 and the wording «تلميع الخارجي». Not approved yet.
 - 2026-12-22 — New Year editions sent (wash/polish and all-packages, dark and light): fireworks, confetti, one gold "2027". Gold is a seasonal accent only. Not approved yet.
+- 2026-12-26 — Client asked for the ELITE START story with all text and the red on the car removed (car, background, logo only) to add his own effect. Sent: `05-designs/social/story-clean-background/` v01. Built by the Creative Director from the archived v01 source (two-minute strip of text; no design change).
