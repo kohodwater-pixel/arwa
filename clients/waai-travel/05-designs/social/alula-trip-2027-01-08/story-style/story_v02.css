@@ -1,0 +1,59 @@
+/* Waai Travel - AlUla trip story v02, 1080x1920 */
+@font-face{font-family:"Tajawal W";font-weight:700;src:url("assets/fonts/Tajawal-Bold.ttf")}
+@font-face{font-family:"Tajawal W";font-weight:800;src:url("assets/fonts/Tajawal-ExtraBold.ttf")}
+@font-face{font-family:"Plex W";font-weight:500;src:url("assets/fonts/IBMPlexSansArabic-Medium.ttf")}
+@font-face{font-family:"Plex W";font-weight:600;src:url("assets/fonts/IBMPlexSansArabic-SemiBold.ttf")}
+@font-face{font-family:"Plex W";font-weight:700;src:url("assets/fonts/IBMPlexSansArabic-Bold.ttf")}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#170c07}
+body{font-family:"Plex W",sans-serif;font-weight:500;color:#fff}
+.story{background:linear-gradient(180deg,#7FA9CF,#6F9CC6 420px,#170c07 900px);position:relative;width:1080px;height:1920px;overflow:hidden;direction:rtl}
+.abs{position:absolute}.ltr{direction:ltr;unicode-bidi:isolate}
+/* photo sits 140px lower; the haze covers the strip this opens at the top */
+.bg{position:absolute;left:0;top:140px;width:1080px;height:1920px;background:url("assets/photos/alula_qasr-al-farid_bg.jpg") 50% 50%/cover;filter:saturate(1.06) contrast(1.04);-webkit-mask:linear-gradient(transparent,#000 300px)}
+.haze{position:absolute;inset:0;background:
+  radial-gradient(560px 330px at 540px 200px,rgba(255,253,250,.97) 0,rgba(255,253,250,.94) 45%,rgba(255,252,248,.55) 75%,rgba(255,252,248,0) 100%),
+  radial-gradient(900px 300px at 540px 450px,rgba(255,251,245,.8) 0,rgba(255,251,245,.62) 50%,rgba(255,251,245,0) 100%),
+  linear-gradient(180deg,rgba(255,253,250,.5) 0,rgba(255,252,247,.56) 480px,rgba(255,248,238,.3) 640px,rgba(255,246,234,0) 820px)}
+.clouds{position:absolute;left:0;top:0;width:1080px;height:760px;opacity:.75;-webkit-mask:linear-gradient(#000 60%,transparent)}
+.shade{position:absolute;inset:0;background:
+  linear-gradient(180deg,rgba(28,13,8,0) 1020px,rgba(28,13,8,.38) 1210px,rgba(26,12,8,.72) 1420px,rgba(24,11,7,.93) 1640px,#170c07 1800px),
+  radial-gradient(1000px 1150px at 540px 900px,rgba(20,8,4,0) 62%,rgba(20,8,4,.3) 100%)}
+.shade{-webkit-mask:linear-gradient(transparent 560px,#000 900px)}
+.logo{left:310px;top:58px;width:460px}
+.headline{left:0;right:0;top:362px;text-align:center;font-family:"Tajawal W";font-weight:800;font-size:106px;line-height:1.25;white-space:nowrap;color:#6E090D}
+.sub{left:0;right:0;top:495px;text-align:center;font-weight:600;font-size:47px;line-height:1.5;white-space:nowrap;color:#3B1A14}
+.star{width:26px;height:26px;top:520px;color:#B40A11}.star.r{right:276px}.star.l{left:276px}
+.glass{background:linear-gradient(160deg,rgba(255,255,255,.17),rgba(255,255,255,.04) 55%),rgba(50,22,13,.6);backdrop-filter:blur(22px) saturate(1.25);border-radius:30px;border:1.5px solid rgba(255,236,214,.3);box-shadow:0 18px 44px rgba(20,8,4,.28),inset 0 1px 0 rgba(255,255,255,.22)}
+.vr{width:1.5px;background:linear-gradient(transparent,rgba(255,236,214,.6) 20%,rgba(255,236,214,.6) 80%,transparent);flex:none}
+.chips{left:150px;top:594px;width:780px;height:96px;display:flex;align-items:center;border-radius:48px;white-space:nowrap}
+.chips .vr{height:52px}
+.chips .d{flex:0 0 306px;text-align:center;font-family:"Tajawal W";font-weight:800;font-size:54px;line-height:1;padding-top:14px}
+.chips .e{flex:1;text-align:center;font-size:34px;line-height:1.5}
+.price{left:60px;top:1172px;width:960px;height:216px;display:flex;align-items:center}
+.price .vr{height:136px}
+.price .label{flex:0 0 252px;text-align:center;font-weight:600;font-size:38px;line-height:1.5}
+.price .mid{flex:1;display:flex;align-items:center;justify-content:center;gap:20px;direction:ltr}
+.price .now{font-family:"Tajawal W";font-weight:800;font-size:196px;line-height:1;height:152px;position:relative;top:14px}
+.price .col{display:flex;flex-direction:column;align-items:center;gap:16px}
+.price .sar{width:62px;height:70px}
+.price .was{display:flex;align-items:center;gap:7px;font-weight:600;font-size:42px;line-height:1;color:#FFE3C4}
+.price .was svg{width:25px;height:28px}
+.price .was span{position:relative}
+.price .was span::after{content:"";position:absolute;left:-5px;right:-5px;top:50%;height:4px;background:#FF5A50;border-radius:2px;transform:rotate(-9deg)}
+.price .group{flex:0 0 232px;text-align:center;font-weight:500;font-size:30px;line-height:1.45;white-space:nowrap}
+.price .group svg{display:block;margin:0 auto 10px;width:60px;height:36px}
+.incs{left:60px;top:1408px;width:960px;height:164px;display:flex;align-items:center;padding:0 0 0 12px}
+.incs .lab{flex:0 0 150px;text-align:center;font-family:"Tajawal W";font-weight:800;font-size:40px;line-height:1.25;padding-top:6px}
+.incs .vr{height:104px}
+.incs .row{flex:1;display:flex;justify-content:space-between;padding:0 16px 0 6px}
+.inc{text-align:center;font-weight:500;font-size:23.5px;line-height:1.45;white-space:nowrap}
+.inc svg{display:block;margin:0 auto 9px;width:54px;height:48px;fill:none;stroke:#fff;stroke-width:2.8;stroke-linecap:round;stroke-linejoin:round}
+.cta{left:330px;top:1602px;width:420px;height:98px;border-radius:49px;background:linear-gradient(180deg,#D80E16,#A3090F);display:flex;align-items:center;justify-content:center;gap:24px;font-weight:700;font-size:43px;line-height:1;box-shadow:0 14px 40px rgba(216,14,22,.35),inset 0 1.5px 0 rgba(255,255,255,.35)}
+.cta .t{padding-bottom:6px}
+.cta .dot{width:54px;height:54px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center}
+.cta .dot svg{width:20px;height:20px;fill:none;stroke:#A3090F;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.phone{left:0;right:0;top:1722px;display:flex;justify-content:center;align-items:baseline;gap:20px;white-space:nowrap;line-height:1.5}
+.phone .t{font-size:32px}.phone .n{font-weight:700;font-size:42px}
+.logo-hippo{left:444px;top:1812px;width:192px;height:64.5px}
+.chips{background:linear-gradient(160deg,rgba(255,255,255,.1),rgba(255,255,255,.02) 55%),rgba(62,24,16,.76)}
