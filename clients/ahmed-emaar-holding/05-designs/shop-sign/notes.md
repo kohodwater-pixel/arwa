@@ -229,3 +229,7 @@ All-gold was not made: it is too weak on both surfaces (see contrast).
 - Tile size, band height, and clear wall height up to the window sill.
 - What is behind the marble cladding: fixings must reach the structure, not only the tile. The top of the lettering crosses a horizontal tile joint.
 - Source: `_work/build_mockup_site2_v05.py`.
+
+## v06: names only, no logo mark (2027-01-02, owner's change)
+- Lettering, letter size, height on the wall, depth and shadows are as in v05; the two lines are re-centred on the bay. Overall size is now about **196.5 × 44.5 cm** (was 250 cm with the mark), with about 1 m clear to each beam (estimate).
+- Variants: 1 gold faces with navy returns and edge; 2 all navy. The v03 artwork and v04 drawing still include the mark. Source: `_work/build_mockup_site2_v06_no-mark.py`.
