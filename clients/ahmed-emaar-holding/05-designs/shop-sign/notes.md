@@ -194,3 +194,38 @@ In option A the name is about 20% larger than in v01, which had an alef of 12.3 
   - The small dots are suggested as solid or shallower pieces.
 - **V1 caption:** now says, in Arabic first, then English, that gold measures about 1.9:1 against the sunlit plaster, reads mainly through its shadows, and is not recommended.
 - **Still open:** the V2 and V3 mockups were built with the old mark-width figure, which only enters the depth-offset estimate. The shift this causes is under 0.1 cm and is not visible.
+
+---
+
+# v05: mockups on the correct shop photo, site 2 (2027-01-02)
+
+**Status:** mockups only, not approved. The artwork is v03, unchanged. The earlier site mockups (v03/v04) were made on the wrong shop photo and are superseded for placement; the files have not been moved.
+
+## Files (the numbering is new; do not mix it with the old V1–V3)
+| New | Colours | Old equivalent |
+|---|---|---|
+| 1 `site2-v1-gold-navy-edge` | gold faces, navy returns and navy edge | V3 |
+| 2 `site2-v2-navy-gold-mark` | navy names; gold mark, now with navy returns and edge so it holds on the pale wall | V2, mark changed |
+| 3 `site2-v3-all-navy` | everything navy | new |
+
+All-gold was not made: it is too weak on both surfaces (see contrast).
+
+## Position and size (estimates from the photo, no site measurements)
+- **Scale:** the joints fit 30 × 60 cm wall tiles and 60 × 30 cm band tiles. The tile size is an ASSUMPTION; the perspective fit supports the 1:2 proportion, not the absolute size.
+- **Dark band:** about 30 cm high. The lockup is 44.6 cm high at 2.5 m, so it does not fit. With about 4 cm margins it would shrink to about 1.25 m wide (Arabic letter body about 6 cm, English capitals about 4 cm).
+- **Chosen position:** pale marble wall above the band, 250 × 44.6 cm, letter bottoms about 15 cm above the band, centred between the two canopy beams (bay about 3.95 m, so about 70 cm clear each side).
+- **Depth shown, including 1.5 cm stand-off:** mark and Arabic 5.3 cm (letter 3.8), English 4.5 cm (letter 3.0).
+
+## Contrast (WCAG ratio, swatch against average photo pixels; an indicator only)
+| | Wall, about #E5E7E6 | Band, about #7A818B |
+|---|---|---|
+| Gold #D4A95F | 1.8 | 1.8 |
+| Navy #102232 | **13.0** | 4.1 |
+
+- Gold on navy is 7.4, which is why the navy edge makes gold work here.
+- The band looks dark by eye but averages mid-grey in this exposure, with pale veins. Gold reaches only about 2.7 on its darkest parts.
+
+## To confirm on site
+- Tile size, band height, and clear wall height up to the window sill.
+- What is behind the marble cladding: fixings must reach the structure, not only the tile. The top of the lettering crosses a horizontal tile joint.
+- Source: `_work/build_mockup_site2_v05.py`.
