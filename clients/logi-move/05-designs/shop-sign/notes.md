@@ -13,3 +13,5 @@ Copy: «شركة لوجي موف», Arabic only, one line (owner's change). Typo
 - Placement: front face of the slab above the shutter, centred between the two rebar stubs, about 46–52 cm above the crack at the assumed scale.
 - BEFORE FIXING: long open crack, exposed rebar, holes and hairline cracks, some behind the letters. Structural inspection and repair first.
 - Photo: `logi-move_shopfront-photo_site-correct_2027-01-02.jpg`. Sources in `_work/`: `artwork_v02.py`, `camera.py`, `mockup_v02.py`.
+- Night views (`…-mockup-site-night_ar_v02.png`): letters stay black; warm-white LEDs behind them light the wall (halo back-lighting), letters held about 2.5 cm off the wall. Light colour of about 3000–4000 K is an ASSUMPTION.
+- The night scene is simulated from the daytime photo; real brightness depends on the LEDs, the wall finish and the street lighting. Source: `_work/mockup_night_v02.py`.
