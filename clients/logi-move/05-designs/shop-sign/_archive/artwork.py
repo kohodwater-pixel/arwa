@@ -50,13 +50,21 @@ def text(f,s,rtl=False,track=0,space=None):
 def fitw(g,w):
     k=w/(g.bounds[2]-g.bounds[0]); g=af.scale(g,k,k,origin=(0,0)); return af.translate(g,-g.bounds[0]-w/2,-g.bounds[1])
 def soften(g,r): return g.buffer(-r*.55).buffer(r*1.1).buffer(-r*.55)   # rounds both corner types
+def spread(ar,low,high=14):
+    # open the dots away from the strokes so they stay separate when seen from below
+    ps=polys(ar); mid=(ar.bounds[1]+ar.bounds[3])/2; big=max(p.area for p in ps); o=[]
+    for p in ps:
+        if p.area<big*.2: p=af.translate(p,0,low if p.centroid.y>mid else -high)
+        o.append(p)
+    return unary_union(o)
 def stack(ar,la,gap):
+    ar=spread(ar,26); ar=af.translate(ar,0,-ar.bounds[1])
     la=af.translate(la,0,ar.bounds[3]+gap-la.bounds[1]); g=unary_union([ar,la])
     return af.translate(g,0,-(g.bounds[1]+g.bounds[3])/2),ar,la
 W=2500
 def A():
     k=font('notokufiarabic/NotoKufiArabic[wght].ttf',wght=900); l=font('inter/Inter[opsz,wght].ttf',wght=900,opsz=32)
-    return stack(fitw(text(k,'لوجي موف',1,space=-60),W),fitw(text(l,'LOGI MOVE',track=620),W*.9),68)
+    return stack(fitw(text(k,'لوجي موف',1,space=-60),W),fitw(text(l,'LOGI MOVE',track=620),W*.84),100)
 # ---- drawn options: constant stroke on a skeleton. ch = corner size; rnd -> true fillets and round caps (B), else chamfers (C)
 def st(pts,w,ch=.55,closed=False,rnd=False):
     P=[np.array(p[:2],float) for p in pts]; R=[p[2] if len(p)>2 else ch for p in pts]; out=[]; n=len(P)
@@ -78,11 +86,11 @@ def B():
     dot=lambda x,y:o.append(LineString([(x,y),(x,y+.001)]).buffer(.6,quad_segs=32))
     ring=lambda x:pr([(x,0),(x+2.4,0),(x+2.4,2.4),(x,2.4)],closed=True,ch=R)
     def waw(x): ring(x); pr([(x+2.4,1.2),(x+2.4,-1.85,1.5),(x-.3,-1.85)])
-    pr([(21.3,4.7),(21.3,0,1.1),(18,0)]); waw(16.2)
+    pr([(21.3,4.7),(21.3,0,1.1),(18,0)]); waw(16.2); n=len(o)
     pr([(11.5,2.4),(14.4,2.4,1.3),(14.4,0,.35),(10.2,0)]); dot(12.9,-1.55)
-    pr([(11,0),(9.3,0,.85),(9.3,-1.85,1.0),(6.1,-1.85,1.3),(6.1,.55)]); dot(6.95,-3.35); dot(8.45,-3.35)
+    pr([(11,0),(9.3,0,.85),(9.3,-1.85,1.0),(6.1,-1.85,1.3),(6.1,.55)]); dot(6.95,-3.35); dot(8.45,-3.35); o[n:]=[af.translate(g,.45,0) for g in o[n:]]; n=len(o)
     ring(1.9); pr([(3.1,0),(0,0)]); waw(-1.9)
-    f=-5.7; ring(f); pr([(f+1.2,0),(f-3.0,0,1.3),(f-3.0,1.75)]); dot(f+1.2,4.05)
+    f=-5.7; ring(f); pr([(f+1.2,0),(f-3.0,0,1.3),(f-3.0,1.75)]); dot(f+1.2,4.05); o[n:]=[af.translate(g,-.65,0) for g in o[n:]]
     ar=unary_union(o); o.clear()
     def L(x): pr([(x,4),(x,0,.5),(x+2.1,0)])
     def O(x): pr([(x,0),(x+3.4,0),(x+3.4,4),(x,4)],closed=True,ch=1.7)
@@ -93,7 +101,7 @@ def B():
     def E(x): pr([(x+2.3,4),(x,4,.5),(x,0,.5),(x+2.3,0)]); pr([(x,2),(x+2.0,2)])
     x=0
     for fn,ad in((L,3.9),(O,5.2),(G,5.1),(I,4.0),(M,5.6),(O,4.9),(V,5.0),(E,0)): fn(x); x+=ad
-    return stack(fitw(flip(ar),W),fitw(flip(unary_union(o)),1500),62)
+    return stack(fitw(flip(ar),W),fitw(flip(unary_union(o)),1380),100)
 def para(x,y,w=1.05,h=.95,s=.4): return Polygon([(x-w/2-s/2,y-h/2),(x+w/2-s/2,y-h/2),(x+w/2+s/2,y+h/2),(x-w/2+s/2,y+h/2)])
 def C_():
     w=1.0; o=[]; pr=lambda *a,**k:o.append(st(*a,w,**k))
@@ -103,11 +111,11 @@ def C_():
     tL=lambda x,y:Polygon([(x-.1,y+.6),(x+.45,y+.6),(x+.42,y+.5),(x,y-.5),(x-.1,y-.6)])
     def waw(x): ring(x); pr([(x+2.3,1.2),(x+2.3,-1.9),(x-.5,-1.9)]); cuts.append(tL(x-.5,-1.9))
     cuts=[]
-    pr([(21.7,5),(21.7,0),(18.6,0)]); cuts.append(tri(21.7,5)); waw(16.7)
+    pr([(21.7,5),(21.7,0),(18.6,0)]); cuts.append(tri(21.7,5)); waw(16.7); n=len(o); m=len(cuts)
     pr([(11.4,2.3),(13.7,2.3),(14.75,0),(10.2,0)],ch=0); cuts.append(tL(11.4,2.3)); o.append(para(12.6,-1.6))
-    pr([(11,0),(9.2,0),(9.2,-1.9),(6.3,-1.9),(6.3,.8)]); cuts.append(tri(6.3,.8)); o+= [para(6.95,-3.3),para(8.55,-3.3)]
+    pr([(11,0),(9.2,0),(9.2,-1.9),(6.3,-1.9),(6.3,.8)]); cuts.append(tri(6.3,.8)); o+= [para(6.95,-3.3),para(8.55,-3.3)]; o[n:]=[af.translate(g,.35,0) for g in o[n:]]; cuts[m:]=[af.translate(g,.35,0) for g in cuts[m:]]; n=len(o); m=len(cuts)
     ring(2.2); pr([(2.9,0),(.3,0)]); waw(-1.6)
-    f=-5.6; ring(f); pr([(f+.8,0),(f-3.3,0),(f-3.3,1.8)]); cuts.append(tri(f-3.3,1.8)); o.append(para(f+1.15,3.75))
+    f=-5.6; ring(f); pr([(f+.8,0),(f-3.3,0),(f-3.3,1.8)]); cuts.append(tri(f-3.3,1.8)); o.append(para(f+1.15,3.75)); o[n:]=[af.translate(g,-.7,0) for g in o[n:]]; cuts[m:]=[af.translate(g,-.7,0) for g in cuts[m:]]
     ar=unary_union(o).difference(unary_union(cuts)); o.clear(); cuts.clear()
     def L(x): pr([(x,4.5),(x,0,0),(x+2.7,0)])
     def O(x): pr([(x,0),(x+3,0),(x+3,4),(x,4)],closed=True,ch=.9)
@@ -118,7 +126,7 @@ def C_():
     def E(x): pr([(x+3,4),(x,4,0),(x,0,0),(x+3,0)]); pr([(x,2),(x+2.6,2)])
     x=0
     for fn,ad in((L,5.3),(O,6.2),(G,6.2),(I,5.4),(M,7.2),(O,5.6),(V,6.8),(E,0)): fn(x); x+=ad
-    return stack(fitw(flip(ar),W),fitw(flip(unary_union(o)),W*.86),68)
+    return stack(fitw(flip(ar),W),fitw(flip(unary_union(o)),W*.78),100)
 OPT={'a':A,'b':B,'c':C_}
 def polys(g): return [p for p in (g.geoms if hasattr(g,'geoms') else [g]) if p.area>50]
 def svgpath(g): return ' '.join('M'+' L'.join(f'{x:.1f} {y:.1f}' for x,y in r.coords[:-1])+' Z' for p in polys(g) for r in [p.exterior,*p.interiors])

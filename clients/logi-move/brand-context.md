@@ -65,3 +65,6 @@
 | Date | What was delivered | Where |
 |---|---|---|
 | | | |
+
+## Log (added 2027-01-02)
+- 2027-01-02 — Client opened for a shop sign only; no identity, nothing approved. OWNER: black raised letters, ARABIC ONLY, text «شركة لوجي موف» on one line. v02 mockups A/B/C on the correct shop front sent (`05-designs/shop-sign/`); v01 (with an assumed Latin "LOGI MOVE") archived. Assumptions: sign 3.05 m wide, photo scale from a shutter about 3 m wide. The slab above the shutter is cracked with exposed rebar: inspection and repair needed before fixing. No independent review, no ad-reference check, not approved. Shop photo corrected by the owner (see `_originals/README.md`).
